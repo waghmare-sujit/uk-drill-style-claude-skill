@@ -1,0 +1,24 @@
+{
+  "name": "uk-drill-style",
+  "id": "uk-drill-style",
+  "owner": {
+    "name": "waghmare-sujit"
+  },
+  "metadata": {
+    "description": "Claude skill for writing UK drill / road / grime slang style text",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "uk-drill-style",
+      "source": "./",
+      "description": "Write text in UK drill / road / grime slang style — London street English with phonetic spelling, dropped g's, and drill-specific vocabulary",
+      "version": "1.0.0",
+      "author": {
+        "name": "waghmare-sujit"
+      },
+      "keywords": ["drill", "slang", "uk", "grime", "style"],
+      "category": "writing"
+    }
+  ]
+}
